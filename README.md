@@ -2,7 +2,7 @@
 
 Explore, escape, and bring colour back to the universe!
 
-Iris is a 2D Unity platformer made with four collaborators for a second-year class project. Players explore a colourful world, overcome platforming challenges, and escape.
+Iris is a 2D Unity platformer made with four collaborators for a class project. Players explore a colourful world, overcome platforming challenges, and escape.
 
 ## Technology
 
