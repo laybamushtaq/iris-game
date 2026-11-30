@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: 8422e986976be4e41b81a03a3517eb3c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8258231802716157004
+    second: spinattack-removebg-preview_0
+  - first:
+      213: -7405106383663566808
+    second: spinattack-removebg-preview_1
+  - first:
+      213: -4771766131648814240
+    second: spinattack-removebg-preview_2
+  - first:
+      213: -8290868879172089954
+    second: spinattack-removebg-preview_3
+  - first:
+      213: 8033960389607641087
+    second: spinattack-removebg-preview_4
+  - first:
+      213: -5476119167802334729
+    second: spinattack-removebg-preview_5
+  - first:
+      213: 4559156786265627471
+    second: spinattack-removebg-preview_6
+  - first:
+      213: -9126075381945891809
+    second: spinattack-removebg-preview_7
+  - first:
+      213: -1204053835021274077
+    second: spinattack-removebg-preview_8
+  - first:
+      213: -2160038675663416903
+    second: spinattack-removebg-preview_9
+  - first:
+      213: -8690400788914256230
+    second: spinattack-removebg-preview_10
+  - first:
+      213: 1162990375886492655
+    second: spinattack-removebg-preview_11
+  - first:
+      213: 2347689753325898958
+    second: spinattack-removebg-preview_12
+  - first:
+      213: 7761068438234579006
+    second: spinattack-removebg-preview_13
+  - first:
+      213: -261625377650663673
+    second: spinattack-removebg-preview_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 392
+        width: 80
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb054eededd46d80800000000000000
+      internalID: -8258231802716157004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 369
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82071cd5af6cb3990800000000000000
+      internalID: -7405106383663566808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 314
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06325d33cf747cdb0800000000000000
+      internalID: -4771766131648814240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 128
+        width: 264
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e974b996eaae0fc80800000000000000
+      internalID: -8290868879172089954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 312
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff4f1a986c5e7f60800000000000000
+      internalID: 8033960389607641087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 288
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f12f6f61aae004b0800000000000000
+      internalID: -5476119167802334729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 256
+        width: 7
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b9ca011f0654f30800000000000000
+      internalID: 4559156786265627471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 190
+        width: 22
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f148da9cacaa95180800000000000000
+      internalID: -9126075381945891809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 239
+        width: 10
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3243c199a675a4fe0800000000000000
+      internalID: -1204053835021274077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 210
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b11af3d4400602e0800000000000000
+      internalID: -2160038675663416903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 129
+        width: 96
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96cdf4b68e756780800000000000000
+      internalID: -8690400788914256230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 97
+        width: 113
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe399e7c595c32010800000000000000
+      internalID: 1162990375886492655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 98
+        width: 99
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc80dd546ba49020800000000000000
+      internalID: 2347689753325898958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 122
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30c77aef9ad4bb60800000000000000
+      internalID: 7761068438234579006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spinattack-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 86
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f97ecea158e5cf0800000000000000
+      internalID: -261625377650663673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spinattack-removebg-preview_0: -8258231802716157004
+      spinattack-removebg-preview_1: -7405106383663566808
+      spinattack-removebg-preview_10: -8690400788914256230
+      spinattack-removebg-preview_11: 1162990375886492655
+      spinattack-removebg-preview_12: 2347689753325898958
+      spinattack-removebg-preview_13: 7761068438234579006
+      spinattack-removebg-preview_14: -261625377650663673
+      spinattack-removebg-preview_2: -4771766131648814240
+      spinattack-removebg-preview_3: -8290868879172089954
+      spinattack-removebg-preview_4: 8033960389607641087
+      spinattack-removebg-preview_5: -5476119167802334729
+      spinattack-removebg-preview_6: 4559156786265627471
+      spinattack-removebg-preview_7: -9126075381945891809
+      spinattack-removebg-preview_8: -1204053835021274077
+      spinattack-removebg-preview_9: -2160038675663416903
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
