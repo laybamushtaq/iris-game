@@ -8,7 +8,6 @@ Iris is a 2D Unity platformer made with four collaborators for a class project. 
 
 - Unity
 - C#
-- ShaderLab and HLSL
 
 ## Collaboration
 
